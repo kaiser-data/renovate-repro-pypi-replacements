@@ -5,36 +5,14 @@
   ],
   "packageRules": [
     {
-      "matchCurrentVersion": "<=0.6.2",
-      "matchDatasources": [
-        "pypi"
-      ],
-      "matchPackageNames": [
-        "docopt"
-      ],
-      "replacementName": "docopt-ng",
-      "replacementVersion": "0.6.3"
-    },
-    {
-      "matchCurrentVersion": "<=0.5.6",
+      "matchCurrentVersion": ">=0.5.0 <=0.5.6",
       "matchDatasources": [
         "pypi"
       ],
       "matchPackageNames": [
         "msgpack-python"
       ],
-      "replacementName": "msgpack",
-      "replacementVersion": "0.5.6"
-    },
-    {
-      "matchDatasources": [
-        "pypi"
-      ],
-      "matchPackageNames": [
-        "sklearn"
-      ],
-      "replacementName": "scikit-learn",
-      "replacementVersion": "1.9.1"
+      "replacementName": "msgpack"
     },
     {
       "matchCurrentVersion": ">=2.1.0",
@@ -45,17 +23,6 @@
         "tensorflow-gpu"
       ],
       "replacementName": "tensorflow"
-    },
-    {
-      "matchCurrentVersion": "<=0.22.0",
-      "matchDatasources": [
-        "pypi"
-      ],
-      "matchPackageNames": [
-        "TTS"
-      ],
-      "replacementName": "coqui-tts",
-      "replacementVersion": "0.22.1"
     }
   ]
 }
