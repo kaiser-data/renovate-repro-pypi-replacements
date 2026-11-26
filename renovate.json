@@ -5,7 +5,7 @@
   ],
   "packageRules": [
     {
-      "matchCurrentVersion": ">=0.5.0 <=0.5.6",
+      "matchCurrentVersion": ">=0.5.0,<=0.5.6",
       "matchDatasources": [
         "pypi"
       ],
