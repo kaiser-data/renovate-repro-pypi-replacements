@@ -1,0 +1,61 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "matchCurrentVersion": "<=0.6.2",
+      "matchDatasources": [
+        "pypi"
+      ],
+      "matchPackageNames": [
+        "docopt"
+      ],
+      "replacementName": "docopt-ng",
+      "replacementVersion": "0.6.3"
+    },
+    {
+      "matchCurrentVersion": "<=0.5.6",
+      "matchDatasources": [
+        "pypi"
+      ],
+      "matchPackageNames": [
+        "msgpack-python"
+      ],
+      "replacementName": "msgpack",
+      "replacementVersion": "0.5.6"
+    },
+    {
+      "matchDatasources": [
+        "pypi"
+      ],
+      "matchPackageNames": [
+        "sklearn"
+      ],
+      "replacementName": "scikit-learn",
+      "replacementVersion": "1.9.1"
+    },
+    {
+      "matchCurrentVersion": ">=2.1.0",
+      "matchDatasources": [
+        "pypi"
+      ],
+      "matchPackageNames": [
+        "tensorflow-gpu"
+      ],
+      "replacementName": "tensorflow"
+    },
+    {
+      "matchCurrentVersion": "<=0.22.0",
+      "matchDatasources": [
+        "pypi"
+      ],
+      "matchPackageNames": [
+        "TTS"
+      ],
+      "replacementName": "coqui-tts",
+      "replacementVersion": "0.22.1"
+    }
+  ]
+}
